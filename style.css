@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.head-box {
+    background-color: rgb(240, 149, 84);
+    align-items: center;
+    padding: 20px 40px;
+    width: 100%;
+    justify-content: space-between;
+
+
+
+}
+
+.box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+}
+
+.circle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+
+
+}
+
+.box-1 {
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+
+  
+    /* align-items: center; */
+
+}
+
+.menus>ul {
+    display: flex;
+    gap: 20px;
+
+    justify-content: center;
+    list-style: none;
+
+
+}
+
+.main-box {
+    padding: 20px;
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    flex: 1;
+    /* object-fit: cover; */
+
+}
+
+.image {
+    /* width:500px; */
+    /* height: auto; */
+    padding: 20px;
+    flex: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image>img {
+    width: 100%;
+}
+
+
+.text {
+
+    /* background-color: antiquewhite; */
+    font-size: 18px;
+    flex: 1;
+
+    margin: 10px;
+    display: flex;
+    
+    justify-content: center;
+
+   
+    align-items: center;
+
+}
+.text>h2{
+    width: 500px;
+    text-align: center;
+}
+
+.end-box {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+
+    justify-content: center;
+
+    flex-direction: column;
+    align-items: center;
+    
+
+}
+
+
+.container-1,
+.container-2,
+.container-3 {
+
+    max-width: 500px;
+    background-color: rgb(164, 226, 205);
+
+    border-radius: 20px;
+    padding: 30px;
+}
+
+.container-2 {
+    background-color: rgb(193, 240, 132);
+}
+
+.container-3 {
+    background-color: hsl(48, 69%, 72%);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@media(min-width:900px) {
+    .head-box {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+
+
+
+    }
+
+    .main-box {
+        flex-direction: row;
+
+
+    }
+
+    .end-box {
+        flex-direction: row;
+        gap: 30px;
+
+    }
+
+    .image>img {
+        max-width: 500px;
+    }
+    .text{
+        justify-content: start;
+    }
+    .text>h2{
+        text-align: start;
+    }
+}
